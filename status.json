@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T08:08:35.144763+00:00",
+  "checkedAt": "2026-12-01T15:59:00.048953+00:00",
   "sources": [
     {
       "url": "https://www.teacherhorizons.com/jobs?countries=China",
@@ -69,7 +69,7 @@
       "date": "Thu, 26 Nov 2026 11:03:14 +0000"
     },
     {
-      "title": "Who is WEIRD? Cultural considerations when teaching with generative AI tools",
+      "title": "Who is WEIRD? On teaching, generative AI tools, and cultural bias",
       "url": "https://www.raspberrypi.org/blog/who-is-weird-thoughts-on-teaching-with-generative-ai-tools/",
       "date": "Tue, 24 Nov 2026 11:36:22 +0000"
     },
@@ -95,5 +95,5 @@
     }
   ],
   "feedError": null,
-  "feedUpdatedAt": "2026-11-30T08:08:35.792565+00:00"
+  "feedUpdatedAt": "2026-12-01T15:59:00.903642+00:00"
 }
