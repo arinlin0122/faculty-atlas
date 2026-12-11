@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T14:23:23.517136+00:00",
+  "checkedAt": "2026-12-11T14:57:37.156332+00:00",
   "sources": [
     {
       "url": "https://www.teacherhorizons.com/jobs?countries=China",
@@ -64,6 +64,11 @@
   ],
   "articles": [
     {
+      "title": "AI detectives: Opening the case for early AI literacy",
+      "url": "https://www.raspberrypi.org/blog/ai-detectives-opening-the-case-for-early-ai-literacy/",
+      "date": "Fri, 11 Dec 2026 14:55:27 +0000"
+    },
+    {
       "title": "There is no AI without CS",
       "url": "https://www.raspberrypi.org/blog/there-is-no-ai-without-cs/",
       "date": "Mon, 07 Dec 2026 12:00:00 +0000"
@@ -87,13 +92,8 @@
       "title": "Hello World #31 out now: Physical computing and robotics",
       "url": "https://www.raspberrypi.org/blog/hello-world-31-out-now-physical-computing-and-robotics/",
       "date": "Wed, 18 Nov 2026 15:24:35 +0000"
-    },
-    {
-      "title": "Experience AI begins reaching classrooms across Latin America",
-      "url": "https://www.raspberrypi.org/blog/experience-ai-begins-reaching-classrooms-across-latin-america/",
-      "date": "Thu, 05 Nov 2026 09:24:31 +0000"
     }
   ],
   "feedError": null,
-  "feedUpdatedAt": "2026-12-10T14:23:24.138657+00:00"
+  "feedUpdatedAt": "2026-12-11T14:57:37.805289+00:00"
 }
